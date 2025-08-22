@@ -1,0 +1,403 @@
+
+.home-content {
+  --background: #f8f9fa;
+}
+
+.home-container {
+  padding: 0 16px 100px 16px;
+}
+
+/* Header */
+.home-header ion-toolbar {
+  --background: white;
+  --color: #333;
+  --padding-top: 10px;
+  --padding-bottom: 10px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+}
+
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #e74c3c, #f39c12);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.user-details {
+  text-align: left;
+}
+
+.user-greeting {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.user-name {
+  margin: 2px 0 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.header-btn {
+  --color: #666;
+  background-color: #eaeaea;
+  border-radius: 50%;
+  position: relative;
+}
+
+.notification-badge {
+  position: absolute;
+}
+
+.notification-badge::after {
+  content: '';
+  position: absolute;
+  top: -6px;   /* jarak di atas badge */
+  right: -6px; /* posisi kanan */
+  width: 8px;  /* ukuran titik */
+  height: 8px;
+  background: red; /* warna titik */
+  border-radius: 50%;
+  border: 2px solid white; /* biar ada outline putih */
+}
+
+/* Stats Cards */
+
+.stat-card {
+  margin: 0;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  height: 80px;
+  color: white !important;
+  width: 100%;
+}
+
+.stat-card ion-card-content {
+  
+  text-align: left;
+  color: white !important;
+}
+
+.stat-card-orange {
+  background: linear-gradient(135deg, #EE3535, #FF8A65);
+}
+
+.stat-card-green {
+  background: linear-gradient(135deg, #10B981, #34D399);
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+ion-card-content .stat-label {
+  color: white !important;
+  font-size: 1rem;
+}
+
+/* Sections */
+.section {
+  margin-top: 32px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 0 4px;
+}
+
+.section-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.section-link {
+  font-size: 14px;
+  color: #e74c3c;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Services Grid */
+.services-grid {
+  padding: 0;
+}
+
+.service-card {
+  margin: 0;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+}
+
+.qr-card {
+  background-color: white;
+}
+
+.qr-card-content {
+  display: flex;
+  justify-content: space-between; /* teks di kiri, icon di kanan */
+  align-items: center;
+}
+
+.service-icon-container {
+width: 30%;
+text-align: center;
+border-radius: 50%;
+
+}
+
+.service-text {
+  flex: 1; /* supaya teks ambil ruang tersisa */
+}
+
+.qr-icon {
+  border-radius: 50%;
+}
+
+.service-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.service-subtitle {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.3;
+  margin: 0 0 8px 0;
+}
+
+.service-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-top:1rem;
+  color: #2196f3;
+  font-weight: 500;
+}
+
+.arrow {
+  font-weight: bold;
+}
+
+/* Service Buttons */
+.service-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dine-card, .takeaway-card {
+  background-color: white;
+}
+
+.dine-card ion-card-content,
+.takeaway-card ion-card-content {
+  padding: 12px;
+  align-items: center;
+  gap: 10px;
+}
+
+.dine-icon {
+  background: #e8f5e8;
+}
+
+.takeaway-icon {
+  background: #fff3e0;
+}
+
+.service-icon-container{
+
+}
+
+.service-icon-small {
+  font-size: 32px;
+  color: #4caf50;
+}
+
+.service-subtitle-active {
+  color: #4caf50;
+}
+
+.service-subtitle-queue {
+  color: #ff9800;
+}
+
+.takeaway-card .service-icon-small {
+  color: #ff9800;
+}
+
+.service-title-small {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 2px 0;
+}
+
+.service-subtitle-small {
+  font-size: 10px;
+  color: #666;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Activity List */
+.activity-list {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.activity-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --min-height: 70px;
+  --border-color: #f0f0f0;
+  background-color: white;
+}
+
+.activity-item:last-child {
+  --border-style: none;
+}
+
+.activity-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.activity-icon ion-icon {
+  color: white;
+  font-size: 16px;
+}
+
+.activity-content {
+  flex: 1;
+  background-color: white;
+}
+
+.activity-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.activity-subtitle {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+.activity-time {
+  color: #999;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+/* Bottom Tabs */
+.bottom-tabs {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0 20px 0;
+  border-top: 1px solid #f0f0f0;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+  z-index: 1000;
+}
+
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tab-item.active {
+  color: #e74c3c;
+}
+
+.tab-item:not(.active) {
+  color: #999;
+}
+
+.tab-icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.tab-label {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .home-container {
+    padding: 0 12px 100px 12px;
+  }
+  
+  .user-name {
+    font-size: 14px;
+  }
+  
+  .stat-number {
+    font-size: 20px;
+  }
+}

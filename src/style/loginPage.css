@@ -1,0 +1,145 @@
+.login-content {
+  --background: #f5f5f5;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Logo */
+.logo-container {
+  margin-bottom: 30px;
+}
+
+.logo-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  font-size: 30px;
+  color: white;
+}
+
+/* Title */
+.app-title {
+  color: #333;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.app-subtitle {
+  color: #999;
+  font-size: 16px;
+  margin: 0 0 40px 0;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.custom-input {
+  --background: #fafafa;
+  --border-radius: 12px;
+  --border-color: #e0e0e0;
+  --border-style: solid;
+  --border-width: 1px;
+  --padding-start: 15px;
+  --padding-end: 15px;
+  --min-height: 50px;
+}
+
+.input-icon {
+  color: #999;
+  margin-right: 10px;
+}
+
+.form-input {
+  --placeholder-color: #999;
+  font-size: 16px;
+  color: black;
+}
+
+.password-toggle {
+  color: #999;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.password-toggle:hover {
+  color: #666;
+}
+
+/* Button */
+.login-button {
+  --background: #e74c3c;
+  --background-hover: #c0392b;
+  --background-activated: #a93226;
+  --border-radius: 12px;
+  --box-shadow: none;
+  height: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 20px 0;
+}
+
+/* Forgot Password */
+.forgot-password-container {
+  margin-bottom: 40px;
+}
+
+.forgot-password-link {
+  color: #e74c3c;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.app-footer {
+  font-size: 12px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+.app-footer p {
+  margin: 2px 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+  
+  .app-title {
+    font-size: 24px;
+  }
+}

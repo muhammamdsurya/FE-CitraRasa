@@ -9,11 +9,23 @@ import {
   IonTabs,
   setupIonicReact
 } from '@ionic/react';
+import {
+  notifications,
+  menu,
+  qrCodeOutline,
+  restaurantOutline,
+  bagOutline,
+  checkmarkCircle,
+  timeOutline,
+  alertCircle,
+  homeOutline,
+  receiptOutline,
+  listOutline,
+  bookOutline,
+  personOutline,
+} from "ionicons/icons";
 import { IonReactRouter } from '@ionic/react-router';
 import { images, square, triangle } from 'ionicons/icons';
-import Tab1 from './pages/Tab1';
-import Tab2 from './pages/Tab2';
-import Tab3 from './pages/Tab3';
 
 /* Core CSS required for Ionic components to work properly */
 import '@ionic/react/css/core.css';
@@ -33,6 +45,16 @@ import '@ionic/react/css/display.css';
 
 /* Theme variables */
 import './theme/variables.css';
+import HomePage from './pages/HomePage';
+import DineIn from './pages/DineIn';
+import TakeAway from './pages/TakeAway';
+import FoodMenu from './pages/FoodMenu';
+import Profile from './pages/Profle';
+import HistoryOrder from './pages/HistoryOrder';
+import ActiveOrder from './pages/ActiveOrder';
+import QrScanner from './pages/QrScanner';
+import LoginPage from './pages/LoginPage';
+import RegisterPage from './pages/RegisterPage';
 
 setupIonicReact();
 
@@ -41,31 +63,53 @@ const App: React.FC = () => (
     <IonReactRouter>
       <IonTabs>
         <IonRouterOutlet>
-          <Route exact path="/tab1">
-            <Tab1 />
+           <Route exact path="/login">
+            <LoginPage />
           </Route>
-          <Route exact path="/tab2">
-            <Tab2 />
+          <Route exact path="/register">
+            <RegisterPage />
           </Route>
-          <Route path="/tab3">
-            <Tab3 />
+          <Route exact path="/home">
+            <HomePage />
           </Route>
-          <Route exact path="/">
-            <Redirect to="/tab1" />
+          <Route exact path="/dine-in">
+            <DineIn />
+          </Route>
+          <Route exact path="/takeaway">
+            <TakeAway />
+          </Route>
+          <Route exact path="/food-menu">
+            <FoodMenu />
+          </Route>
+          <Route exact path="/history">
+            <HistoryOrder />
+          </Route>
+          <Route exact path="/order">
+            <ActiveOrder />
+          </Route>
+          <Route exact path="/scan">
+            <QrScanner />
+          </Route>
+          <Route exact path="/profile">
+            <Profile />
           </Route>
         </IonRouterOutlet>
         <IonTabBar slot="bottom">
-          <IonTabButton tab="tab1" href="/tab1">
-            <IonIcon aria-hidden="true" icon={triangle} />
-            <IonLabel>Tab 1</IonLabel>
+          <IonTabButton tab="home" href="/home">
+            <IonIcon aria-hidden="true" icon={homeOutline} />
+            <IonLabel>Home</IonLabel>
           </IonTabButton>
-          <IonTabButton tab="tab2" href="/tab2">
-            <IonIcon icon={images} />
-            <IonLabel>Photos</IonLabel>
+          <IonTabButton tab="order" href="/history">
+            <IonIcon aria-hidden="true" icon={receiptOutline} />
+            <IonLabel>Pesanan</IonLabel>
           </IonTabButton>
-          <IonTabButton tab="tab3" href="/tab3">
-            <IonIcon aria-hidden="true" icon={square} />
-            <IonLabel>Tab 3</IonLabel>
+          <IonTabButton tab="menu" href="/food-menu">
+            <IonIcon aria-hidden="true" icon={bookOutline} />
+            <IonLabel>Pesanan</IonLabel>
+          </IonTabButton>
+           <IonTabButton tab="profile" href="/profile">
+            <IonIcon aria-hidden="true" icon={personOutline} />
+            <IonLabel>Pesanan</IonLabel>
           </IonTabButton>
         </IonTabBar>
       </IonTabs>

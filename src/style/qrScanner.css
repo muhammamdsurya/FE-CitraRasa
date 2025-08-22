@@ -1,0 +1,116 @@
+
+.qr-content {
+  text-align: center;
+  background: #111;
+  color: #fff;
+  padding: 16px;
+}
+
+/* Scanner frame */
+.scanner-frame {
+  width: 250px;
+  height: 250px;
+  margin: 40px auto 20px;
+  position: relative;
+}
+
+.scanner-border {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #ff5722;
+  position: absolute;
+}
+
+.scanner-border.top-left {
+  top: 0;
+  left: 0;
+  border-right: none;
+  border-bottom: none;
+}
+
+.scanner-border.top-right {
+  top: 0;
+  right: 0;
+  border-left: none;
+  border-bottom: none;
+}
+
+.scanner-border.bottom-left {
+  bottom: 0;
+  left: 0;
+  border-right: none;
+  border-top: none;
+}
+
+.scanner-border.bottom-right {
+  bottom: 0;
+  right: 0;
+  border-left: none;
+  border-top: none;
+}
+
+.scanner-text {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.manual-input {
+  margin: 12px 0;
+}
+
+.input-manual {
+  color: #ff5722;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.recent-scan {
+  background-color: #333;
+  text-align: left;
+  padding: 20px;
+  color: white;
+}
+
+.recent-card {
+  border-radius: 12px;
+  margin: 10px 0;
+  background: #222;
+  color: #fff;
+}
+
+.recent-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.table-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #fff;
+}
+
+.table-badge.red {
+  background: #e74c3c;
+}
+
+.table-badge.green {
+  background: #27ae60;
+}
+
+.table-name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.help-btn {
+  margin: 20px;
+  background-color: #222 !important;
+  color: white;
+  border-radius: 12px;
+}

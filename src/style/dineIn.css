@@ -1,0 +1,87 @@
+.dinein-content {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --padding-top: 12px;
+}
+
+.welcome-card {
+  background: linear-gradient(90deg, #ff5f6d, #ffc371);
+  color: #fff;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.welcome-card h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.table-card {
+  text-align: center;
+  border-radius: 16px;
+  padding: 12px;
+  color: #fff;
+}
+
+.table-card .table-number {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.table-card .table-status {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Colors */
+.table-card.green {
+  background: #2dd36f;
+}
+.table-card.red {
+  background: #eb445a;
+}
+.table-card.orange {
+  background: #ffc409;
+  color: #000;
+}
+.table-card.purple {
+  background: #9c27b0;
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+.legend .dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.legend .green { background: #2dd36f; }
+.legend .red { background: #eb445a; }
+.legend .orange { background: #ffc409; }
+.legend .purple { background: #9c27b0; }
+
+/* Bottom Buttons */
+.bottom-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+}

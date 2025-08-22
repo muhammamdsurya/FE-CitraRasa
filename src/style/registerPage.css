@@ -1,0 +1,217 @@
+.register-content {
+  --background: #f5f5f5;
+}
+
+.register-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100%;
+  padding: 20px;
+}
+
+.register-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px 25px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Logo */
+.logo-container {
+  margin-bottom: 20px;
+}
+
+.logo-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  font-size: 24px;
+  color: white;
+}
+
+/* Title */
+.app-title {
+  color: #333;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+
+.app-subtitle {
+  color: #999;
+  font-size: 14px;
+  margin: 0 0 25px 0;
+}
+
+/* Section Headers */
+.section-header {
+  text-align: left;
+  margin: 20px 0 15px 0;
+}
+
+.section-header h3 {
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.field-label {
+  display: block;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.field-hint {
+  color: #999;
+  font-size: 12px;
+  margin: 5px 0 0 0;
+}
+
+.custom-input {
+  --background: #fafafa;
+  --border-radius: 12px;
+  --border-color: #e0e0e0;
+  --border-style: solid;
+  --border-width: 1px;
+  --padding-start: 15px;
+  --padding-end: 15px;
+  --min-height: 45px;
+}
+
+.input-icon {
+  color: #999;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.form-input {
+  --placeholder-color: #999;
+  font-size: 14px;
+}
+
+.password-toggle {
+  color: #999;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 16px;
+}
+
+.password-toggle:hover {
+  color: #666;
+}
+
+/* Terms and Conditions */
+.terms-container {
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  margin: 20px 0;
+  gap: 12px;
+}
+
+.terms-checkbox {
+  --size: 18px;
+  --checkmark-color: white;
+  --background-checked: #e74c3c;
+  --border-color-checked: #e74c3c;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.terms-text {
+  flex: 1;
+}
+
+.terms-text p {
+  margin: 0 0 5px 0;
+  font-size: 12px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.terms-subtext {
+  color: #999 !important;
+}
+
+/* Buttons */
+.register-button {
+  --background: #e74c3c;
+  --background-hover: #c0392b;
+  --background-activated: #a93226;
+  --border-radius: 12px;
+  --box-shadow: none;
+  height: 45px;
+  font-size: 15px;
+  font-weight: bold;
+  margin: 20px 0 15px 0;
+}
+
+/* Login Link */
+.login-link-container {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-link-container p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.login-link {
+  color: #e74c3c !important;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Header */
+ion-header ion-toolbar {
+  --background: white;
+  --color: #333;
+}
+
+ion-header ion-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 25px 20px;
+  }
+  
+  .app-title {
+    font-size: 22px;
+  }
+
+  .form-group {
+    margin-bottom: 12px;
+  }
+}

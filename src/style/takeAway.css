@@ -1,0 +1,130 @@
+.takeaway-content {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --padding-top: 12px;
+}
+
+/* Banner */
+.banner-card {
+  background: linear-gradient(90deg, #ff5f6d, #ffc371);
+  color: #fff;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.banner-card h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 0 8px 0;
+}
+
+/* Order Card */
+.order-card {
+  border-radius: 16px;
+}
+
+.order-icon {
+  font-size: 24px;
+  color: #ffc409;
+}
+
+/* Queue Cards */
+.queue-card {
+  border-radius: 16px;
+  margin-bottom: 12px;
+}
+
+.queue-id {
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 20px;
+  padding: 6px 12px;
+  color: #fff;
+  margin-right: 12px;
+}
+
+.queue-id.green {
+  background: #2dd36f;
+}
+.queue-id.orange {
+  background: #ffc409;
+  color: #000;
+}
+.queue-id.gray {
+  background: #92949c;
+}
+
+.status-badge {
+  font-size: 12px;
+  border-radius: 12px;
+  padding: 4px 8px;
+  font-weight: bold;
+}
+
+.status-badge.green {
+  background: #2dd36f20;
+  color: #2dd36f;
+}
+
+.status-badge.orange {
+  background: #ffc40920;
+  color: #ffc409;
+}
+
+.status-badge.gray {
+  background: #92949c20;
+  color: #92949c;
+}
+
+.status-badge .eta {
+  margin-left: 6px;
+  font-weight: normal;
+}
+
+/* Stats */
+.stats-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.stat-box {
+  flex: 1;
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+  color: #fff;
+}
+
+.stat-box h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.stat-box.green {
+  background: #2dd36f;
+}
+
+.stat-box.orange {
+  background: #ffc409;
+  color: #000;
+}
+
+.stat-box.red {
+  background: #eb445a;
+}
+
+/* Bottom Buttons */
+.bottom-buttons {
+  margin: 20px 0;
+}

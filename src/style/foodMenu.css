@@ -1,0 +1,116 @@
+.foodmenu-content {
+  --padding-start: 12px;
+  --padding-end: 12px;
+}
+
+/* Tabs */
+.category-tabs {
+  margin: 8px 0;
+  background-color: #eaeaea;
+  display: flex;     /* pastikan flex aktif */
+  border-radius: 12px;
+}
+
+.category-tabs ion-segment-button {
+  --color: #666;
+  --color-checked: #fff;
+  --indicator-color: #eb445a;
+  border-radius: 12px;
+  font-size: 0.8rem;   /* perbaikan dari `.5 rem` */
+  flex: 1;             /* biar semua tab punya ukuran rata */
+}
+.category-tabs ion-segment-button::part(indicator) {
+  border-radius: 12px;
+}
+
+
+/* Menu Card */
+.menu-card {
+  border-radius: 16px;
+  margin: 8px 0;
+  padding: 1.2rem 0;
+}
+.menu-icon {
+  font-size: 24px;
+  margin-right: 12px;
+}
+.menu-info h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+.menu-info p {
+  margin: 2px 0;
+  font-size: 12px;
+  color: #666;
+}
+.menu-price {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.menu-price .price {
+  color: #eb445a;
+  font-weight: bold;
+}
+.menu-price .price-old {
+  text-decoration: line-through;
+  font-size: 12px;
+  color: #999;
+}
+.menu-price .tag {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #fff;
+}
+.menu-price .tag.populer {
+  background: #ffc409;
+  color: #000;
+}
+.menu-price .tag.vegan {
+  background: #2dd36f;
+}
+.menu-price .tag.pedas {
+  background: #eb445a;
+}
+
+/* Actions */
+.menu-actions {
+  margin-left: auto;
+}
+.add-btn {
+  font-size: 28px;
+  color: #eb445a;
+}
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.qty-controls ion-icon {
+  font-size: 24px;
+  color: #eb445a;
+}
+
+/* Footer Cart */
+.cart-footer {
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+}
+.cart-footer .total {
+  font-weight: bold;
+  color: #eb445a;
+}
+.lanjut-btn {
+  border-radius: 8px;
+  font-weight: bold;
+}
